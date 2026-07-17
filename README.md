@@ -45,20 +45,11 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-
-
-</div>
-
----
-
 ### 🐍 Contribution Snake
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mohamadammar21-0518/mohamadammar21-0518/output/github-contribution-grid-snake.svg" width="100%"/>
+
 
 </div>
 
