@@ -4,7 +4,7 @@
 
 Undergraduate developer · Seeking an AI Engineering or Automation internship
 
-[Portfolio](#project-gallery) &nbsp; / &nbsp; [Engineering approach](#engineering-approach) &nbsp; / &nbsp; [Toolbox](#toolbox) &nbsp; / &nbsp; [GitHub activity](https://github.com/mohamadammar21-0518?tab=overview)
+[Portfolio](#project-gallery) &nbsp; / &nbsp; [Engineering approach](#engineering-approach) &nbsp; / &nbsp; [Toolbox](#toolbox) &nbsp; / &nbsp; [GitHub activity](#github-activity)
 
 </div>
 
@@ -95,15 +95,28 @@ Undergraduate developer · Seeking an AI Engineering or Automation internship
 
 ## Toolbox
 
-<div align="center">
+<p align="center"><strong>Languages &amp; application frameworks</strong></p>
+<p align="center"><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,ts,react,fastapi,nodejs,kotlin&amp;theme=dark&amp;perline=6" alt="Python, TypeScript, React, FastAPI, Node.js, Kotlin" /></a></p>
 
-![Python](https://img.shields.io/badge/Python-253B4C?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-253B4C?style=flat-square) ![React](https://img.shields.io/badge/React-253B4C?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-253B4C?style=flat-square)
+<p align="center"><strong>AI, data &amp; automation</strong></p>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=sklearn,opencv,postgres,mysql,sqlite&amp;theme=dark&amp;perline=5" alt="scikit-learn, OpenCV, PostgreSQL, MySQL, SQLite" /><br/>
+<img src="https://img.shields.io/badge/n8n-243447?style=for-the-badge&amp;logo=n8n&amp;logoColor=FF6D5A" alt="n8n" />
+<img src="https://img.shields.io/badge/Ollama-243447?style=for-the-badge&amp;logo=ollama&amp;logoColor=white" alt="Ollama" />
+<img src="https://img.shields.io/badge/Pandas-243447?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/Chroma-243447?style=for-the-badge" alt="Chroma" />
+<img src="https://img.shields.io/badge/RAGAS-243447?style=for-the-badge" alt="RAGAS" />
+</p>
 
-![Chroma](https://img.shields.io/badge/Chroma-253B4C?style=flat-square) ![RAGAS](https://img.shields.io/badge/RAGAS-253B4C?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-253B4C?style=flat-square) ![n8n](https://img.shields.io/badge/n8n-253B4C?style=flat-square)
+<p align="center"><strong>Development &amp; deployment</strong></p>
+<p align="center"><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,docker,aws,androidstudio,vscode&amp;theme=dark&amp;perline=6" alt="Git, GitHub, Docker, AWS, Android Studio, VS Code" /></a></p>
 
-![Docker](https://img.shields.io/badge/Docker-253B4C?style=flat-square) ![Kotlin](https://img.shields.io/badge/Kotlin-253B4C?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-253B4C?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit-learn-253B4C?style=flat-square)
+## GitHub activity
 
-</div>
+<p align="center">
+<a href="https://github.com/mohamadammar21-0518?tab=overview"><img height="170" alt="GitHub activity statistics" src="https://github-readme-stats.vercel.app/api?username=mohamadammar21-0518&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=0D1826&amp;title_color=58E1C3&amp;text_color=E2E8F0&amp;icon_color=58E1C3&amp;border_color=29455D" /></a>
+<a href="https://github.com/mohamadammar21-0518?tab=repositories"><img height="170" alt="Most used public repository languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamadammar21-0518&amp;layout=compact&amp;langs_count=6&amp;bg_color=0D1826&amp;title_color=58E1C3&amp;text_color=E2E8F0&amp;icon_color=58E1C3&amp;border_color=29455D" /></a>
+</p>
 
 [View all repositories →](https://github.com/mohamadammar21-0518?tab=repositories)
 
