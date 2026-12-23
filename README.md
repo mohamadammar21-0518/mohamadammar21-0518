@@ -1,130 +1,110 @@
 <div align="center">
 
-<img width="100%" alt="Mohamad Ammar" src="https://capsule-render.vercel.app/api?type=waving&color=0:102535,65:14565C,100:237D78&height=180&section=header&text=Mohamad%20Ammar&fontSize=42&fontColor=ffffff&animation=fadeIn" />
+<img width="100%" alt="Mohamad Ammar" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:17435A,100:16796F&height=210&section=header&text=Mohamad%20Ammar&fontSize=43&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=AI%20Engineering%20%2F%20Automation&descSize=17&descAlignY=58" />
 
-![AI engineering and automation](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=21&pause=1400&color=36BCF7&center=true&vCenter=true&width=640&lines=AI+Engineering+and+Automation;Explore+my+projects+below)
+Undergraduate developer · Seeking an AI Engineering or Automation internship
+
+[Portfolio](#project-gallery) &nbsp; / &nbsp; [Engineering approach](#engineering-approach) &nbsp; / &nbsp; [Toolbox](#toolbox) &nbsp; / &nbsp; [GitHub activity](https://github.com/mohamadammar21-0518?tab=overview)
 
 </div>
 
-I’m an undergraduate student seeking an **AI Engineering or Automation internship**. I build applications that connect AI models to practical tasks, from finding evidence in PDFs to turning voice requests into actions a person can review.
+## Project gallery
 
-## Project explorer
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/mohamadammar21-0518/DocMind"><img width="100%" alt="DocMind" src="https://img.shields.io/badge/DocMind-267E87?style=for-the-badge" /></a>
+<br/><sub>AI / RAG</sub>
+<p>PDF → hybrid retrieval → cited answer</p>
+<a href="https://github.com/mohamadammar21-0518/DocMind">Repository ↗</a> · <a href="https://github.com/mohamadammar21-0518/DocMind/blob/main/backend/rag_core.py">Explore code ↗</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/mohamadammar21-0518/LocalVoice_CRM"><img width="100%" alt="LocalVoice CRM" src="https://img.shields.io/badge/LocalVoice%20CRM-4275A5?style=for-the-badge" /></a>
+<br/><sub>VOICE / CRM</sub>
+<p>Speech → intent → reviewable action</p>
+<a href="https://github.com/mohamadammar21-0518/LocalVoice_CRM">Repository ↗</a> · <a href="https://github.com/mohamadammar21-0518/LocalVoice_CRM/blob/main/server/voiceActions.ts">Explore code ↗</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/mohamadammar21-0518/GhostTrace"><img width="100%" alt="GhostTrace" src="https://img.shields.io/badge/GhostTrace-7759AB?style=for-the-badge" /></a>
+<br/><sub>DATA GOVERNANCE</sub>
+<p>Deletion contract → verification → recovery drills</p>
+<a href="https://github.com/mohamadammar21-0518/GhostTrace">Repository ↗</a> · <a href="https://github.com/mohamadammar21-0518/GhostTrace/blob/main/code/service/drill.py">Explore code ↗</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/mohamadammar21-0518/telegram_bikerental_bot"><img width="100%" alt="Rental Bot" src="https://img.shields.io/badge/Rental%20Bot-267E87?style=for-the-badge" /></a>
+<br/><sub>AUTOMATION</sub>
+<p>Telegram → request preview → confirmation</p>
+<a href="https://github.com/mohamadammar21-0518/telegram_bikerental_bot">Repository ↗</a> · <a href="https://github.com/mohamadammar21-0518/telegram_bikerental_bot/blob/main/telegram-bridge/conversation.mjs">Explore code ↗</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/mohamadammar21-0518/Trafficlight_system"><img width="100%" alt="AdaptiveFlow" src="https://img.shields.io/badge/AdaptiveFlow-4275A5?style=for-the-badge" /></a>
+<br/><sub>SIMULATION / CV</sub>
+<p>Traffic observations → signal decisions in SUMO</p>
+<a href="https://github.com/mohamadammar21-0518/Trafficlight_system">Repository ↗</a> · <a href="https://github.com/mohamadammar21-0518/Trafficlight_system/blob/main/adaptiveflow/control.py">Explore code ↗</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/mohamadammar21-0518/AutoPilot-Round2"><img width="100%" alt="AutoPilot Round 2" src="https://img.shields.io/badge/AutoPilot%20Round%202-7759AB?style=for-the-badge" /></a>
+<br/><sub>POLICY / AI</sub>
+<p>Outreach request → consent and capacity checks</p>
+<a href="https://github.com/mohamadammar21-0518/AutoPilot-Round2">Repository ↗</a> · <a href="https://github.com/mohamadammar21-0518/AutoPilot-Round2/blob/main/app/services/policy_engine.py">Explore code ↗</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/mohamadammar21-0518/vancotrack"><img width="100%" alt="VancoTrack" src="https://img.shields.io/badge/VancoTrack-267E87?style=for-the-badge" /></a>
+<br/><sub>ANDROID</sub>
+<p>Lab report review and monitoring coursework</p>
+<a href="https://github.com/mohamadammar21-0518/vancotrack">Repository ↗</a> · <a href="https://github.com/mohamadammar21-0518/vancotrack/blob/main/tdm-insight-android/README.md">Explore code ↗</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/mohamadammar21-0518/2026-t20-world-cup-prediction"><img width="100%" alt="T20 Predictor" src="https://img.shields.io/badge/T20%20Predictor-4275A5?style=for-the-badge" /></a>
+<br/><sub>ML / DATA</sub>
+<p>Match inputs → classifier → tournament simulation</p>
+<a href="https://github.com/mohamadammar21-0518/2026-t20-world-cup-prediction">Repository ↗</a> · <a href="https://github.com/mohamadammar21-0518/2026-t20-world-cup-prediction/blob/main/app.py">Explore code ↗</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/mohamadammar21-0518/Snake-Game"><img width="100%" alt="Snake Game" src="https://img.shields.io/badge/Snake%20Game-7759AB?style=for-the-badge" /></a>
+<br/><sub>PYTHON / GAME</sub>
+<p>Keyboard events → game loop → high score</p>
+<a href="https://github.com/mohamadammar21-0518/Snake-Game">Repository ↗</a> · <a href="https://github.com/mohamadammar21-0518/Snake-Game/blob/main/SnakeGame/Snake.py">Explore code ↗</a>
+</td>
+</tr>
+</table>
 
-[![AI engineering](https://img.shields.io/badge/AI%20engineering-14565C?style=for-the-badge)](#ai-engineering) [![Workflow automation](https://img.shields.io/badge/Workflow%20automation-654A82?style=for-the-badge)](#workflow-automation) [![Simulation and apps](https://img.shields.io/badge/Simulation%20and%20apps-355C88?style=for-the-badge)](#simulation-and-apps)
-
-### Inside DocMind
-
-Choose a stage to explore how a PDF becomes a cited answer.
-
-| 1 · Retrieve | 2 · Generate | 3 · Evaluate |
-| --- | --- | --- |
-| [Find relevant passages](https://github.com/mohamadammar21-0518/DocMind/blob/main/backend/rag_core.py) | [Follow the API request](https://github.com/mohamadammar21-0518/DocMind/blob/main/backend/main.py) | [Inspect the grounding test](https://github.com/mohamadammar21-0518/DocMind/blob/main/backend/tests/test_ragas_evaluation.py) |
-
-### AI engineering
-
-Find evidence in PDFs, review a voice-generated action, or simulate a tournament. Select a project to see its implementation.
+## Engineering approach
 
 <details>
-<summary><strong>📚 DocMind · PDF question answering</strong></summary>
+<summary><b>How I build AI applications</b></summary>
 
-How does a question become a cited answer? Follow the PDF retrieval pipeline from vector and keyword search to the passages used for generation.
-
-[Trace retrieval](https://github.com/mohamadammar21-0518/DocMind/blob/main/backend/rag_core.py) · [Open repository](https://github.com/mohamadammar21-0518/DocMind)
+- Retrieve relevant PDF passages and evaluate answer grounding in [DocMind](https://github.com/mohamadammar21-0518/DocMind/blob/main/backend/rag_core.py).
+- Turn voice requests into actions that a person can review in [LocalVoice CRM](https://github.com/mohamadammar21-0518/LocalVoice_CRM/blob/main/server/voiceActions.ts).
+- Explore model inference and scenario simulation in [T20 Predictor](https://github.com/mohamadammar21-0518/2026-t20-world-cup-prediction/blob/main/app.py).
 
 </details>
 
 <details>
-<summary><strong>🎙️ LocalVoice CRM · Voice workflows</strong></summary>
+<summary><b>How I design automation with human review</b></summary>
 
-Follow a spoken CRM request to a proposed action, then see how confirmation writes it to the database.
-
-[Inspect action confirmation](https://github.com/mohamadammar21-0518/LocalVoice_CRM/blob/main/server/voiceActions.ts) · [Open repository](https://github.com/mohamadammar21-0518/LocalVoice_CRM)
-
-</details>
-
-<details>
-<summary><strong>🏏 T20 World Cup Predictor · Match simulation</strong></summary>
-
-Follow a match through model inference and the team-tier adjustment, then see how the tournament simulator advances teams.
-
-[Trace a prediction](https://github.com/mohamadammar21-0518/2026-t20-world-cup-prediction/blob/main/app.py) · [Open repository](https://github.com/mohamadammar21-0518/2026-t20-world-cup-prediction)
+- Preview and confirm rental updates in [Rental Bot](https://github.com/mohamadammar21-0518/telegram_bikerental_bot/blob/main/telegram-bridge/conversation.mjs).
+- Verify deletion and recovery behavior in [GhostTrace](https://github.com/mohamadammar21-0518/GhostTrace/blob/main/code/service/drill.py).
+- Evaluate outreach policy decisions in [AutoPilot](https://github.com/mohamadammar21-0518/AutoPilot-Round2/blob/main/app/services/policy_engine.py).
 
 </details>
 
-[↑ Project explorer](#project-explorer)
+## Toolbox
 
-### Workflow automation
+<div align="center">
 
-Follow a rental request, a deletion recovery drill, or an outreach policy decision. Select a project to see its implementation.
+![Python](https://img.shields.io/badge/Python-253B4C?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-253B4C?style=flat-square) ![React](https://img.shields.io/badge/React-253B4C?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-253B4C?style=flat-square)
 
-<details>
-<summary><strong>🏍️ Motorbike Rental Bot · Workflow automation</strong></summary>
+![Chroma](https://img.shields.io/badge/Chroma-253B4C?style=flat-square) ![RAGAS](https://img.shields.io/badge/RAGAS-253B4C?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-253B4C?style=flat-square) ![n8n](https://img.shields.io/badge/n8n-253B4C?style=flat-square)
 
-See how a rental request becomes a draft that a partner can correct, confirm, or cancel in Telegram.
+![Docker](https://img.shields.io/badge/Docker-253B4C?style=flat-square) ![Kotlin](https://img.shields.io/badge/Kotlin-253B4C?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-253B4C?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit-learn-253B4C?style=flat-square)
 
-[Explore the conversation handler](https://github.com/mohamadammar21-0518/telegram_bikerental_bot/blob/main/telegram-bridge/conversation.mjs) · [Open repository](https://github.com/mohamadammar21-0518/telegram_bikerental_bot)
+</div>
 
-</details>
+[View all repositories →](https://github.com/mohamadammar21-0518?tab=repositories)
 
-<details>
-<summary><strong>🔎 GhostTrace · Deletion verification</strong></summary>
 
-Explore the audit pipeline and the repository’s synthetic recovery drills, including what happens when a deleted record returns.
-
-[Follow the audit pipeline](https://github.com/mohamadammar21-0518/GhostTrace/blob/main/code/audit/pipeline.py) · [Open repository](https://github.com/mohamadammar21-0518/GhostTrace)
-
-</details>
-
-<details>
-<summary><strong>⚙️ AutoPilot Round 2 · Hackathon command center</strong></summary>
-
-Explore the application behind the hackathon starter and how its API is assembled.
-
-[Inspect the API entry point](https://github.com/mohamadammar21-0518/AutoPilot-Round2/blob/main/app/main.py) · [Open repository](https://github.com/mohamadammar21-0518/AutoPilot-Round2)
-
-</details>
-
-[↑ Project explorer](#project-explorer)
-
-### Simulation and apps
-
-Explore a traffic controller, an Android lab-report screen, or a Pygame event loop. Select a project to see its implementation.
-
-<details>
-<summary><strong>🚦 AdaptiveFlow · Traffic simulation</strong></summary>
-
-Explore how the simulator chooses signal phases. The project guide also walks through a headless SUMO run.
-
-[Inspect signal control](https://github.com/mohamadammar21-0518/Trafficlight_system/blob/main/adaptiveflow/control.py) · [Open repository](https://github.com/mohamadammar21-0518/Trafficlight_system)
-
-</details>
-
-<details>
-<summary><strong>📱 VancoTrack · Android development</strong></summary>
-
-Explore the Kotlin app’s lab-report review screen and how it presents captured information for review.
-
-[Explore the review screen](https://github.com/mohamadammar21-0518/vancotrack/blob/main/tdm-insight-android/app/src/main/java/my/edu/aiu/app/tdminsight/ui/screens/LabReportReviewScreen.kt) · [Open repository](https://github.com/mohamadammar21-0518/vancotrack)
-
-</details>
-
-<details>
-<summary><strong>🐍 Snake Game · Python and Pygame</strong></summary>
-
-Explore the game loop, difficulty settings, and keyboard controls. Press P to pause and Enter to resume.
-
-[Inspect the game loop](https://github.com/mohamadammar21-0518/Snake-Game/blob/main/SnakeGame/Snake.py) · [Open repository](https://github.com/mohamadammar21-0518/Snake-Game)
-
-</details>
-
-[↑ Project explorer](#project-explorer)
-
-## Tools I use
-
-- **AI and data** — Python, Chroma, BM25, RAGAS, pandas, and scikit-learn
-- **Automation and speech** — n8n, Telegram, Google Sheets, Ollama, and faster-whisper
-- **Application development** — TypeScript, React, Node.js, FastAPI, and Docker
-
-## Other projects
-
-[Venue Booking System](https://github.com/mohamadammar21-0518/Venue_booking_system) · [Elite Gallery](https://github.com/mohamadammar21-0518/Elite-Gallery)
