@@ -118,6 +118,15 @@ Undergraduate developer · Seeking an AI Engineering or Automation internship
 <a href="https://github.com/mohamadammar21-0518?tab=repositories"><img height="170" alt="Most used public repository languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamadammar21-0518&amp;layout=compact&amp;langs_count=6&amp;bg_color=0D1826&amp;title_color=58E1C3&amp;text_color=E2E8F0&amp;icon_color=58E1C3&amp;border_color=29455D" /></a>
 </p>
 
+<p align="center"><strong>Contribution snake</strong></p>
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohamadammar21-0518/mohamadammar21-0518/main/assets/github-snake-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mohamadammar21-0518/mohamadammar21-0518/main/assets/github-snake.svg" />
+<img alt="Animated snake navigating my GitHub contribution graph" src="https://raw.githubusercontent.com/mohamadammar21-0518/mohamadammar21-0518/main/assets/github-snake.svg" width="100%" />
+</picture>
+</p>
+
 [View all repositories →](https://github.com/mohamadammar21-0518?tab=repositories)
 
 
