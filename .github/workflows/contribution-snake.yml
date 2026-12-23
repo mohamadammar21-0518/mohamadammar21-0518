@@ -40,4 +40,5 @@ jobs:
             exit 0
           fi
           git commit -m "chore: refresh contribution snake"
-          git push
+          git pull --rebase origin main
+          git push origin HEAD:main
